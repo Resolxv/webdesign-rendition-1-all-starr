@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allstarrelectricandsolar.com/sitemap.xml
