@@ -12,7 +12,7 @@ It is a plain static site: HTML, CSS and a little JavaScript. There's nothing to
 | `privacy.html` | Privacy page for the quote form |
 | `style.css`, `js/` | Styles and scripts |
 | `img/`, `fonts/` | Photos, logo, background art and self-hosted fonts |
-| `renditions/` | All earlier design versions (open `renditions/index.html` for a menu): 1 dark original, 2 dark with info card, 3 light template, 4 sunrise. They share the `img/` and `fonts/` folders |
+| `renditions/` | All earlier design versions (open `renditions/index.html` for a menu): 1 dark original, 2 dark with info card, 3 light template, 4 sunrise, 5 editorial (detailed). They share the `img/` and `fonts/` folders |
 | `netlify.toml` | Security headers and caching, used if you host on Netlify |
 | `robots.txt`, `sitemap.xml`, `share.jpg`, favicons | Search engines, link previews, browser tab icon |
 
